@@ -63,7 +63,7 @@
       "lang": "Chinese",
       "name": "USATalk (美国通)",
       "domain": "www.usatalk.cn",
-      "active": false
+      "active": true
     },
     {
       "country": "Vietnam",
